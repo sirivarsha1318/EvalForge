@@ -1,0 +1,1 @@
+Measured in development environment with SQLite and inline job processing: 20 evaluation requests, concurrency 4, and 10 expression cases per job. These figures do not measure the Redis/Celery/PostgreSQL stack or guarantee sustained throughput. Run the benchmark on that stack for resume-ready measured results.

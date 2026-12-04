@@ -1,0 +1,92 @@
+{
+  "jobs": 20,
+  "concurrency": 4,
+  "successful": 20,
+  "failed": 0,
+  "wall_seconds": 0.101,
+  "successful_jobs_per_second": 197.724,
+  "mean_success_latency_ms": 18.49,
+  "p95_success_latency_ms": 30.1,
+  "results": [
+    {
+      "success": true,
+      "seconds": 0.03518547900011981
+    },
+    {
+      "success": true,
+      "seconds": 0.011962359999870387
+    },
+    {
+      "success": true,
+      "seconds": 0.022753401000045415
+    },
+    {
+      "success": true,
+      "seconds": 0.016627893999611842
+    },
+    {
+      "success": true,
+      "seconds": 0.014418576000025496
+    },
+    {
+      "success": true,
+      "seconds": 0.028636890999678144
+    },
+    {
+      "success": true,
+      "seconds": 0.020087457000045106
+    },
+    {
+      "success": true,
+      "seconds": 0.01868752000018503
+    },
+    {
+      "success": true,
+      "seconds": 0.0185331910001878
+    },
+    {
+      "success": true,
+      "seconds": 0.017622018000110984
+    },
+    {
+      "success": true,
+      "seconds": 0.02835881999999401
+    },
+    {
+      "success": true,
+      "seconds": 0.012460572999771102
+    },
+    {
+      "success": true,
+      "seconds": 0.01611399600005825
+    },
+    {
+      "success": true,
+      "seconds": 0.01345053899967752
+    },
+    {
+      "success": true,
+      "seconds": 0.030097713000031945
+    },
+    {
+      "success": true,
+      "seconds": 0.014695324000058463
+    },
+    {
+      "success": true,
+      "seconds": 0.01633079600014753
+    },
+    {
+      "success": true,
+      "seconds": 0.013441829999919719
+    },
+    {
+      "success": true,
+      "seconds": 0.011665782000363834
+    },
+    {
+      "success": true,
+      "seconds": 0.008691314000316197
+    }
+  ]
+}

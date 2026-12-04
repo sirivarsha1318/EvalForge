@@ -1,0 +1,7 @@
+# Optional override for a password-protected local/demo instance.
+services:
+  api:
+    environment:
+      EVALFORGE_REQUIRE_AUTH: "1"
+      EVALFORGE_DEMO_USER: ${EVALFORGE_DEMO_USER:-reviewer}
+      EVALFORGE_DEMO_PASSWORD: ${EVALFORGE_DEMO_PASSWORD:?Set a strong demo password}
